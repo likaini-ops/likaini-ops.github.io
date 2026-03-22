@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李凯妮 - 个人主页</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f5f5f5; color: #333; line-height: 1.7; }
+        .container { max-width: 850px; margin: 30px auto; padding: 25px; background: white; box-shadow: 0 0 12px rgba(0,0,0,0.08); border-radius: 10px; }
+        header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 35px; padding-bottom: 20px; border-bottom: 2px solid #eee; }
+        h1 { font-size: 2.2rem; color: #1a365d; font-weight: 700; }
+        .lang-btn { padding: 10px 18px; background: #2c5282; color: white; border: none; border-radius: 6px; cursor: pointer; transition: background 0.3s; font-size: 0.95rem; }
+        .lang-btn:hover { background: #2a4365; }
+        section { margin-bottom: 30px; }
+        h2 { font-size: 1.6rem; color: #1a365d; margin-bottom: 15px; border-left: 5px solid #2c5282; padding-left: 12px; }
+        .info-item { margin-bottom: 10px; font-size: 1.05rem; }
+        .info-item strong { color: #2d3748; }
+        .skills { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 15px; }
+        .skill-tag { background: #e8f4f8; color: #2c5282; padding: 6px 16px; border-radius: 20px; font-size: 0.95rem; font-weight: 500; }
+        .edu-list { padding-left: 20px; }
+        .edu-list li { margin-bottom: 8px; font-size: 1.05rem; }
+        .last-update { text-align: right; color: #718096; font-size: 0.9rem; margin-top: 40px; padding-top: 15px; border-top: 1px solid #eee; }
+        /* 中英切换隐藏样式 */
+        [lang="en"] { display: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 lang="zh">李凯妮 - 个人主页</h1>
+            <h1 lang="en">Li Kaini - Personal Homepage</h1>
+            <button class="lang-btn" onclick="toggleLang()">中文 / English</button>
+        </header>
+
+        <!-- 基本信息模块 -->
+        <section>
+            <h2 lang="zh">基本信息</h2>
+            <h2 lang="en">Basic Information</h2>
+            <div class="info-item" lang="zh"><strong>姓名：</strong>李凯妮</div>
+            <div class="info-item" lang="en"><strong>Name：</strong>Li Kaini</div>
+            <div class="info-item" lang="zh"><strong>学校/专业：</strong>华东政法大学 会计学（司法会计方向）</div>
+            <div class="info-item" lang="en"><strong>School/Major：</strong>East China University of Political Science and Law, Forensic Accounting</div>
+            <div class="info-item" lang="zh"><strong>研究/职业方向：</strong>司法会计鉴定、财务舞弊调查、法商融合实务</div>
+            <div class="info-item" lang="en"><strong>Research/Career Direction：</strong>Forensic Accounting Identification, Financial Fraud Investigation, Legal-Business Integration</div>
+            <div class="info-item" lang="zh"><strong>联系方式：</strong>kaini_li@163.com</div>
+            <div class="info-item" lang="en"><strong>Contact：</strong>kaini_li@163.com</div>
+        </section>
+
+        <!-- 个人简介模块 -->
+        <section>
+            <h2 lang="zh">个人简介</h2>
+            <h2 lang="en">About Me</h2>
+            <p lang="zh">就读于华东政法大学司法会计专业，依托学校法学+会计双学科优势，扎实掌握司法会计检查、鉴定、财务分析等核心技能。**核心优势为写作能力突出**，擅长撰写专业报告、案件分析材料，逻辑严谨、表达精准，能够将复杂财务与法律问题转化为清晰易懂的内容，适配司法实务、企业合规、审计鉴定等场景的文书需求。</p>
+            <p lang="en">A student majoring in Forensic Accounting at East China University of Political Science and Law, mastering core skills like forensic accounting inspection, identification and financial analysis with the university's legal-accounting interdisciplinary advantages. My core strength is outstanding writing skills: proficient in drafting professional reports and case analysis materials, with rigorous logic and precise expression. I can transform complex financial and legal issues into clear content, meeting the document requirements of judicial practice, corporate compliance and audit identification.</p>
+        </section>
+
+        <!-- 技能模块 -->
+        <section>
+            <h2 lang="zh">核心技能</h2>
+            <h2 lang="en">Core Skills</h2>
+            <div class="skills">
+                <span class="skill-tag">司法会计鉴定</span>
+                <span class="skill-tag">财务数据分析</span>
+                <span class="skill-tag">财务舞弊识别</span>
+                <span class="skill-tag">专业文书写作</span>
+                <span class="skill-tag">法商融合实务</span>
+                <span class="skill-tag">Excel/财务软件</span>
+            </div>
+        </section>
+
+        <!-- 教育/课程经历模块 -->
+        <section>
+            <h2 lang="zh">教育与课程经历</h2>
+            <h2 lang="en">Education & Course Experience</h2>
+            <ul class="edu-list" lang="zh">
+                <li><strong>教育背景</strong>：华东政法大学 会计学（司法会计方向）本科（在读）</li>
+                <li><strong>核心课程</strong>：司法会计检查、司法会计鉴定、财务报表分析、审计学、经济法、刑法（经济犯罪方向）、统计学、财务管理</li>
+                <li><strong>专业特色</strong>：华东政法大学为全国首批开设司法会计专业的高校，华东地区唯一司法会计特色专业，依托法学强势学科打造法商复合人才培养体系</li>
+            </ul>
+            <ul class="edu-list" lang="en">
+                <li><strong>Education</strong>: Undergraduate, Forensic Accounting, East China University of Political Science and Law (Current)</li>
+                <li><strong>Core Courses</strong>: Forensic Accounting Inspection, Forensic Accounting Identification, Financial Statement Analysis, Auditing, Economic Law, Criminal Law (Economic Crime Direction), Statistics, Financial Management</li>
+                <li><strong>Professional Features</strong>: East China University of Political Science and Law is one of the first universities in China to offer forensic accounting, the only forensic accounting characteristic major in East China, building a legal-business composite talent training system with strong legal disciplines.</li>
+            </ul>
+        </section>
+
+        <!-- 最后更新日期 -->
+        <div class="last-update">
+            <span lang="zh">最后更新日期：</span>
+            <span lang="en">Last Updated：</span>
+            <span id="update-date"></span>
+        </div>
+    </div>
+
+    <script>
+        // 中英切换功能
+        function toggleLang() {
+            const zhElements = document.querySelectorAll('[lang="zh"]');
+            const enElements = document.querySelectorAll('[lang="en"]');
+            zhElements.forEach(el => el.style.display = el.style.display === 'none' ? 'block' : 'none');
+            enElements.forEach(el => el.style.display = el.style.display === 'block' ? 'none' : 'block');
+        }
+
+        // 自动获取当前日期
+        const today = new Date();
+        const options = { year: 'numeric', month: '2-digit', day: '2-digit' };
+        document.getElementById('update-date').textContent = today.toLocaleDateString('zh-CN', options);
+    </script>
+</body>
+</html>
